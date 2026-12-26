@@ -14,7 +14,8 @@
     "automation",
     "browser-testing",
     "web-automation",
-    "claude-skill"
+    "claude-skill",
+    "general-purpose"
   ],
   "dependencies": {
     "playwright": "^1.62.0"
