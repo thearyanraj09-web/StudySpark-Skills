@@ -5,7 +5,7 @@ description: Coordinate the project's frontend design, UI/UX, accessibility, per
 
 # Premium Web Design Workflow
 
-Use this skill as the entry point for substantial frontend design work. It coordinates the project's existing skills and the 21-source catalogue in `docs/WEB_DESIGN_SKILL_SOURCES.md`.
+Use this skill as the entry point for substantial frontend design work. Start with `.agents/skills/web-design-foundations/SKILL.md` for the design process, then select only the specialist skills needed. The 21-source catalogue is in `docs/WEB_DESIGN_SKILL_SOURCES.md`.
 
 ## Operating rules
 
@@ -23,19 +23,19 @@ Use this skill as the entry point for substantial frontend design work. It coord
 
 ## Skill selection
 
-- Visual direction and redesign: start with the installed `design-taste-frontend` and `frontend-design` skills. Consult the UI UX Pro Max, Design Expert, Tobias Kulvik, Meng To, and b4Help sources when a more specific design system or visual treatment is needed.
+- Visual direction and redesign: start with `web-design-foundations`, then use the installed `design-taste-frontend` and `frontend-design` skills. Consult the UI UX Pro Max, Design Expert, Tobias Kulvik, Meng To, and b4Help sources when a more specific design system or visual treatment is needed.
 - Layout, content and user journeys: consult the web design skills source, Liu Chiawei frontend/design skills, and the relevant local UI/UX or accessibility skills.
 - Performance and quality: use the installed performance, core-web-vitals, web-quality-audit, accessibility, best-practices, and SEO skills as relevant.
 - React and Next.js implementation: use the installed Vercel React best-practices and web-design-guidelines skills. Consult the upstream Vercel and Liu Chiawei sources for specialised patterns.
-- Motion: use the installed motion-ref skill first; consult LottieFiles motion design and GSAP guidance for more complex choreography.
+- Motion: use the installed `motion-ref` skill first. Treat LottieFiles motion design as an upstream reference until it is intentionally installed with its licence and required files; use GSAP only when complex choreography warrants a runtime dependency.
 - 3D and shaders: consult the Liu Chiawei 3D skills and the Three.js, React Three Fiber, and Paper Shaders documentation. These are implementation libraries, not agent skills.
-- Components: use shadcn/ui selectively and follow the project's existing styling conventions.
+- Components: inspect the project's existing component system first. Use shadcn/ui selectively; the upstream shadcn skill is registered as a source, not bundled as an installed skill.
 - Browser verification: use the installed Playwright skill for interaction, responsive, and regression checks.
 - Backend: use Supabase skills only when the task touches the project's Supabase integration.
 
 ## Source and licence discipline
 
-- The source catalogue records upstream repositories and their intended roles. Read each upstream licence and current installation instructions before copying or installing code.
+- The source catalogue records upstream repositories and their intended roles. Read each upstream licence and current installation instructions before copying or installing code. The TobiasKulvik/web-design-skills source currently declares no GitHub licence and must remain a link-only reference.
 - Keep upstream files attributable; do not remove copyright or licence notices.
 - Do not treat a GitHub repository being reachable as evidence that its skill is installed, compatible, or tested.
 - Do not copy entire library repositories into the application. Install runtime libraries through the application's package manager and only when a feature requires them.
