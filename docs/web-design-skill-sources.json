@@ -264,4 +264,4 @@
   "validator": "scripts/validate-skills.mjs",
   "localTopLevelSkillCount": 26,
   "lockfileNote": "skills-lock.json tracks 17 selected upstream entries. Some pre-existing local skill folders are bundled in .agents/skills but do not have individual lock entries; check source and license metadata before changing them."
-}\n
+}
