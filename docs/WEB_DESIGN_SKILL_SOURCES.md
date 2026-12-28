@@ -22,11 +22,11 @@ This catalogue records all 21 upstream repositories requested for the StudySpark
 | 7 | [lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill) | Browser automation, interaction, responsive and regression testing | Installed: playwright-skill |
 | 8 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | Supabase development, database and security practices | Installed selected skills: supabase, supabase-postgres-best-practices |
 | 9 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | React/Next.js best practices, web-design guidelines and Vercel optimisation | Installed selected skills: vercel-react-best-practices, web-design-guidelines |
-| 10 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Searchable UI styles, design systems, palettes, typography and reasoning rules | Registered source; not yet added to the local lockfile |
-| 11 | [TobiasKulvik/web-design-skills](https://github.com/TobiasKulvik/web-design-skills) | Modular layout, spacing, typography, colour, hierarchy, responsive UI, accessibility and UX skills | Registered source; modular upstream skills are available |
+| 10 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Searchable UI styles, design systems, palettes, typography and reasoning rules | Local skill folders are present: banner-design, brand, design, design-system, ui-styling, and ui-ux-pro-max. Their origin/version is not fully represented in skills-lock.json. |
+| 11 | [TobiasKulvik/web-design-skills](https://github.com/TobiasKulvik/web-design-skills) | Modular layout, spacing, typography, colour, hierarchy, responsive UI, accessibility and UX skills | Reference only. GitHub reports no licence declaration for this source, so its skill files are not copied into this pack. |
 | 12 | [Opikat/design-expert-skill](https://github.com/Opikat/design-expert-skill) | Unified UX strategy, visual craft, design systems and live-site review | Registered source; review upstream scripts and data requirements before installing |
 | 13 | [b4Help/WebDesignSkills](https://github.com/b4Help/WebDesignSkills) | Codex workflows, high-end visual design, redesign, motion and design-reference capture | Registered source; select only relevant skills to avoid duplication |
-| 14 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | Customisable React UI components and shadcn-related agent guidance | Registered component/skill source; use selectively with the app's existing stack |
+| 14 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | Customisable React UI components and shadcn-related agent guidance | Registered component/skill source; not bundled as an installed skill. Use selectively with the app's existing stack. |
 | 15 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Curated collection of 134 DESIGN.md reference systems | Registered design-reference collection; select references rather than importing all |
 | 16 | [liuchiawei/agent-skills](https://github.com/liuchiawei/agent-skills) | Frontend, design, React, Next.js, Three.js and 3D agent skills | Registered source; 41 SKILL.md files were discovered upstream |
 | 17 | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | Motion principles, timing, easing and choreography | Registered source; universal motion guidance |
@@ -39,6 +39,12 @@ This catalogue records all 21 upstream repositories requested for the StudySpark
 | 19 | [paper-design/shaders](https://github.com/paper-design/shaders) | Canvas shader backgrounds and visual effects | Use `@paper-design/shaders-react` or `@paper-design/shaders` only when needed; pin the chosen version |
 | 20 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript 3D rendering library | Add `three` through the app package manager for actual 3D features |
 | 21 | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | React renderer for Three.js | Add `@react-three/fiber` and compatible `three` versions only when React-based 3D is required |
+
+## Local skill-pack status
+
+The repository bundles 26 top-level skills under `.agents/skills/`. The `skills-lock.json` file contains 17 pinned upstream entries; some existing local skill folders are not represented as separate lock entries, so review their provenance before changing or redistributing them. The local `web-design-foundations` and `premium-web-design-workflow` skills provide the primary entry points.
+
+The TobiasKulvik/web-design-skills repository currently has no GitHub licence declaration. Its URL is retained as a reference only; its files are not copied here.
 
 ## Recommended workflow for a website task
 
