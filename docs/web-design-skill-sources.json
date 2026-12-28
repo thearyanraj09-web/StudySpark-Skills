@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Curated upstream source registry for premium frontend/UI work.",
+  "targetSkill": ".agents/skills/premium-web-design-workflow/SKILL.md",
+  "note": "A registered URL is not automatically an installed skill. Runtime libraries and design-reference collections are not agent skills.",
+  "sources": [
+    {
+      "id": "addyosmani-web-quality-skills",
+      "repository": "addyosmani/web-quality-skills",
+      "url": "https://github.com/addyosmani/web-quality-skills",
+      "kind": "agent-skills",
+      "status": "installed-selected",
+      "installedSkills": [
+        "accessibility",
+        "best-practices",
+        "core-web-vitals",
+        "performance",
+        "seo",
+        "web-quality-audit"
+      ]
+    },
+    {
+      "id": "taste-skill",
+      "repository": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "kind": "agent-skills",
+      "status": "installed-selected",
+      "installedSkills": [
+        "design-taste-frontend"
+      ]
+    },
+    {
+      "id": "frontend-skills",
+      "repository": "yassirHam/frontend-skills",
+      "url": "https://github.com/yassirHam/frontend-skills",
+      "kind": "agent-skills",
+      "status": "installed-selected",
+      "installedSkills": [
+        "frontend-design"
+      ]
+    },
+    {
+      "id": "mengto-skills",
+      "repository": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "kind": "agent-skills",
+      "status": "installed-selected",
+      "installedSkills": [
+        "image-to-code",
+        "no-ai-design-slop"
+      ]
+    },
+    {
+      "id": "motion-ref-skill",
+      "repository": "joepUI/motion-ref-skill",
+      "url": "https://github.com/joepUI/motion-ref-skill",
+      "kind": "agent-skills",
+      "status": "installed-selected",
+      "installedSkills": [
+        "motion-ref"
+      ]
+    },
+    {
+      "id": "anthropics-skills",
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "kind": "agent-skills",
+      "status": "installed-selected",
+      "installedSkills": [
+        "pdf"
+      ],
+      "availableNotInstalled": [
+        "frontend-design",
+        "web-artifacts-builder",
+        "webapp-testing"
+      ],
+      "note": "The PDF skill is lock-managed. The other listed skills are upstream alternatives, not installed from this source."
+    },
+    {
+      "id": "playwright-skill",
+      "repository": "lackeyjb/playwright-skill",
+      "url": "https://github.com/lackeyjb/playwright-skill",
+      "kind": "agent-skills",
+      "status": "installed-selected",
+      "installedSkills": [
+        "playwright-skill"
+      ]
+    },
+    {
+      "id": "supabase-agent-skills",
+      "repository": "supabase/agent-skills",
+      "url": "https://github.com/supabase/agent-skills",
+      "kind": "agent-skills",
+      "status": "installed-selected",
+      "installedSkills": [
+        "supabase",
+        "supabase-postgres-best-practices"
+      ]
+    },
+    {
+      "id": "vercel-agent-skills",
+      "repository": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "kind": "agent-skills",
+      "status": "installed-selected",
+      "installedSkills": [
+        "vercel-react-best-practices",
+        "web-design-guidelines"
+      ]
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "kind": "agent-skills",
+      "status": "local-skills-present-source-version-unpinned",
+      "skillAreas": [
+        "ui-ux-pro-max",
+        "design-system",
+        "ui-styling",
+        "design",
+        "brand",
+        "banner-design"
+      ],
+      "localSkillsPresent": [
+        "banner-design",
+        "brand",
+        "design",
+        "design-system",
+        "ui-styling",
+        "ui-ux-pro-max"
+      ],
+      "lockfileTracked": false
+    },
+    {
+      "id": "web-design-skills",
+      "repository": "TobiasKulvik/web-design-skills",
+      "url": "https://github.com/TobiasKulvik/web-design-skills",
+      "kind": "agent-skills",
+      "status": "reference-only-no-license-declared",
+      "skillAreas": [
+        "layout-and-spacing",
+        "typography",
+        "color-systems",
+        "visual-hierarchy",
+        "responsive-design",
+        "ui-components",
+        "interaction-patterns",
+        "ux-flows",
+        "seo",
+        "accessibility"
+      ],
+      "note": "GitHub reports no licence for this repository; its skill files are not copied into this pack."
+    },
+    {
+      "id": "design-expert",
+      "repository": "Opikat/design-expert-skill",
+      "url": "https://github.com/Opikat/design-expert-skill",
+      "kind": "agent-skills",
+      "status": "registered-not-installed",
+      "skillAreas": [
+        "ux-strategy",
+        "aesthetic-direction",
+        "visual-craft",
+        "design-system-generation",
+        "live-site-review"
+      ]
+    },
+    {
+      "id": "webdesignskills",
+      "repository": "b4Help/WebDesignSkills",
+      "url": "https://github.com/b4Help/WebDesignSkills",
+      "kind": "agent-skills",
+      "status": "registered-not-installed",
+      "skillAreas": [
+        "design-first-ui-prompting",
+        "high-end-visual-design",
+        "redesign-existing-projects",
+        "animation-systems",
+        "performance-profiling",
+        "playwright"
+      ]
+    },
+    {
+      "id": "shadcn-ui",
+      "repository": "shadcn-ui/ui",
+      "url": "https://github.com/shadcn-ui/ui",
+      "kind": "component-and-skill-source",
+      "status": "registered-not-installed",
+      "skillAreas": [
+        "shadcn",
+        "migrate-radix-to-base"
+      ],
+      "note": "The repository includes a skill folder, but this pack does not copy its shadcn source files; use the upstream CLI and inspect project compatibility when needed."
+    },
+    {
+      "id": "awesome-design-md",
+      "repository": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "kind": "design-reference-catalog",
+      "status": "registered-reference-only",
+      "referenceCount": 134
+    },
+    {
+      "id": "liuchiawei-agent-skills",
+      "repository": "liuchiawei/agent-skills",
+      "url": "https://github.com/liuchiawei/agent-skills",
+      "kind": "agent-skills",
+      "status": "registered-not-installed",
+      "discoveredSkillFiles": 41,
+      "skillAreas": [
+        "design",
+        "frontend",
+        "3d"
+      ]
+    },
+    {
+      "id": "lottiefiles-motion-design",
+      "repository": "LottieFiles/motion-design-skill",
+      "url": "https://github.com/LottieFiles/motion-design-skill",
+      "kind": "agent-skills",
+      "status": "registered-not-installed",
+      "skillAreas": [
+        "motion-design"
+      ]
+    },
+    {
+      "id": "gsap",
+      "repository": "greensock/GSAP",
+      "url": "https://github.com/greensock/GSAP",
+      "kind": "implementation-library",
+      "status": "registered-library-only",
+      "package": "gsap"
+    },
+    {
+      "id": "paper-shaders",
+      "repository": "paper-design/shaders",
+      "url": "https://github.com/paper-design/shaders",
+      "kind": "implementation-library",
+      "status": "registered-library-only",
+      "packages": [
+        "@paper-design/shaders-react",
+        "@paper-design/shaders"
+      ]
+    },
+    {
+      "id": "threejs",
+      "repository": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "kind": "implementation-library",
+      "status": "registered-library-only",
+      "package": "three"
+    },
+    {
+      "id": "react-three-fiber",
+      "repository": "pmndrs/react-three-fiber",
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "kind": "implementation-library",
+      "status": "registered-library-only",
+      "package": "@react-three/fiber"
+    }
+  ],
+  "installGuide": "docs/INSTALLATION.md",
+  "validator": "scripts/validate-skills.mjs",
+  "localTopLevelSkillCount": 26,
+  "lockfileNote": "skills-lock.json tracks 17 selected upstream entries. Some pre-existing local skill folders are bundled in .agents/skills but do not have individual lock entries; check source and license metadata before changing them."
+}
