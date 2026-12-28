@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "purpose": "Curated upstream source registry for premium frontend/UI work.",
   "targetSkill": ".agents/skills/premium-web-design-workflow/SKILL.md",
-  "note": "A registered URL is not an installed skill. Existing local installations remain tracked in skills-lock.json.",
+  "note": "A registered URL is not automatically an installed skill. Runtime libraries and design-reference collections are not agent skills.",
   "sources": [
     {
       "id": "addyosmani-web-quality-skills",
@@ -73,7 +73,8 @@
         "frontend-design",
         "web-artifacts-builder",
         "webapp-testing"
-      ]
+      ],
+      "note": "The PDF skill is lock-managed. The other listed skills are upstream alternatives, not installed from this source."
     },
     {
       "id": "playwright-skill",
@@ -112,7 +113,7 @@
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "kind": "agent-skills",
-      "status": "registered-not-installed",
+      "status": "local-skills-present-source-version-unpinned",
       "skillAreas": [
         "ui-ux-pro-max",
         "design-system",
@@ -120,14 +121,23 @@
         "design",
         "brand",
         "banner-design"
-      ]
+      ],
+      "localSkillsPresent": [
+        "banner-design",
+        "brand",
+        "design",
+        "design-system",
+        "ui-styling",
+        "ui-ux-pro-max"
+      ],
+      "lockfileTracked": false
     },
     {
       "id": "web-design-skills",
       "repository": "TobiasKulvik/web-design-skills",
       "url": "https://github.com/TobiasKulvik/web-design-skills",
       "kind": "agent-skills",
-      "status": "registered-not-installed",
+      "status": "reference-only-no-license-declared",
       "skillAreas": [
         "layout-and-spacing",
         "typography",
@@ -139,7 +149,8 @@
         "ux-flows",
         "seo",
         "accessibility"
-      ]
+      ],
+      "note": "GitHub reports no licence for this repository; its skill files are not copied into this pack."
     },
     {
       "id": "design-expert",
@@ -179,7 +190,8 @@
       "skillAreas": [
         "shadcn",
         "migrate-radix-to-base"
-      ]
+      ],
+      "note": "The repository includes a skill folder, but this pack does not copy its shadcn source files; use the upstream CLI and inspect project compatibility when needed."
     },
     {
       "id": "awesome-design-md",
@@ -247,5 +259,9 @@
       "status": "registered-library-only",
       "package": "@react-three/fiber"
     }
-  ]
-}
+  ],
+  "installGuide": "docs/INSTALLATION.md",
+  "validator": "scripts/validate-skills.mjs",
+  "localTopLevelSkillCount": 26,
+  "lockfileNote": "skills-lock.json tracks 17 selected upstream entries. Some pre-existing local skill folders are bundled in .agents/skills but do not have individual lock entries; check source and license metadata before changing them."
+}\n
